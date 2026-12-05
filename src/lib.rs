@@ -1,11 +1,11 @@
 pub(crate) mod lib_one;
 
 // i work
-pub(self) mod inside_lib{
+pub(self) mod inside_lib {
     pub(crate) const HEY: u8 = 0x02;
 }
 
-
+#[tracing::instrument]
 pub fn add(left: u64, right: u64) -> u64 {
     left + right
 }
